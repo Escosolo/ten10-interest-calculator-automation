@@ -1,7 +1,7 @@
 # Ten10 Interest Calculator Automation
 
 ## Overview
-This project automates the testing of a web-based interest calculator using Cypress and JavaScript.
+This project contains automated tests for the Ten10 interest calculator using Cypress and JavaScript.
 
 ## Tech Stack
 - Cypress
@@ -9,26 +9,30 @@ This project automates the testing of a web-based interest calculator using Cypr
 - Node.js
 
 ## Test Coverage
-This automation covers:
-- Weekly interest calculation
+The automation covers:
+- Daily interest calculation
 - Monthly interest calculation
 - Yearly interest calculation
-- Interest amount validation
-- Total amount validation
+- Display of calculated interest amount
+- Display of total amount including interest
+- Consent validation
+
+## Assumptions
+Based on observed application behaviour:
+- Daily interest = Principal × Rate / 365
+- Monthly interest = Principal × Rate / 12
+- Yearly interest = Principal × Rate
+- Results are rounded to 2 decimal places
 
 ## How to Run
 1. Install dependencies:
    npm install
 
-2. Open Cypress:
+2. Run in interactive mode:
    npx cypress open
 
-or run headlessly:
+3. Run headless:
    npx cypress run
 
 ## Notes
-- Selectors will need to be updated based on the application under test.
-- Expected values are based on the interpretation of the provided requirements.
-
-## Issues / Assumptions
-- Any bugs or assumptions identified during execution should be documented here.
+This solution focuses on core business-critical scenarios within the time limit provided.
