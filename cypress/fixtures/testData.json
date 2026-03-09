@@ -1,0 +1,23 @@
+{
+  "weekly": {
+    "principal": 1000,
+    "rate": "5",
+    "duration": "Weekly",
+    "expectedInterest": "50",
+    "expectedTotal": "1050"
+  },
+  "monthly": {
+    "principal": 2000,
+    "rate": "10",
+    "duration": "Monthly",
+    "expectedInterest": "200",
+    "expectedTotal": "2200"
+  },
+  "yearly": {
+    "principal": 5000,
+    "rate": "15",
+    "duration": "Yearly",
+    "expectedInterest": "750",
+    "expectedTotal": "5750"
+  }
+}
